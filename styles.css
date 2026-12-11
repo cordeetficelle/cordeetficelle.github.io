@@ -411,8 +411,13 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   transition: color .2s;
 }
 .footer-col a:not(.btn):hover { color: var(--white); }
-.social-links { display: flex; flex-direction: column; gap: .2rem; margin-bottom: 1rem; }
-.footer-news { font-size: .85rem; color: rgba(201,199,221,.7); margin-bottom: 1rem; }
+.social-links { display: flex; flex-direction: column; gap: .5rem; margin-bottom: 1rem; }
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+}
+.social-links svg { flex-shrink: 0; }
 .footer-bottom {
   border-top: 1px solid rgba(201,199,221,.2);
   padding: 1.4rem 0;
