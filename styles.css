@@ -103,11 +103,11 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 }
 .btn-ghost:hover { background: rgba(255,255,255,.15); }
 .btn-outline {
-  background: transparent;
-  color: var(--violet);
-  border-color: var(--violet);
+  background: var(--white);
+  color: var(--violet-deep);
+  border-color: var(--violet-deep);
 }
-.btn-outline:hover { background: var(--violet); color: var(--white); }
+.btn-outline:hover { background: var(--violet-deep); color: var(--white); }
 .btn-small { padding: .6rem 1.4rem; font-size: .85rem; }
 
 /* ---------- Bandeau ---------- */
@@ -238,9 +238,9 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 }
 .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
 .btn-outline-dark {
-  background: transparent;
+  background: rgba(255, 255, 255, .92);
   color: var(--violet-deep);
-  border-color: rgba(38, 33, 119, .45);
+  border-color: var(--violet-deep);
 }
 .btn-outline-dark:hover { background: var(--violet-deep); color: var(--white); }
 
