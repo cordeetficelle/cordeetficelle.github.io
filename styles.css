@@ -733,7 +733,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 }
 .img-collage .collage-over {
   position: absolute;
-  right: -1rem;
+  right: 0;
   bottom: -2.4rem;
   width: 52%;
   border-radius: var(--radius);
