@@ -719,6 +719,27 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   font-style: italic;
 }
 .prose strong { color: var(--violet-deep); font-weight: 500; }
+
+/* ---------- Collage images ---------- */
+.img-collage {
+  position: relative;
+  max-width: 620px;
+  margin: 1.6rem auto 3rem;
+}
+.img-collage .collage-main {
+  width: 70%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.img-collage .collage-over {
+  position: absolute;
+  right: 0;
+  bottom: -1.6rem;
+  width: 46%;
+  border-radius: var(--radius);
+  border: 6px solid var(--white);
+  box-shadow: var(--shadow);
+}
 .prose a:not(.btn) { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
 .prose a:not(.btn):hover { color: var(--violet-deep); }
 
