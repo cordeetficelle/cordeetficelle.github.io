@@ -723,19 +723,21 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 /* ---------- Collage images ---------- */
 .img-collage {
   position: relative;
-  max-width: 760px;
+  max-width: 720px;
   margin: 1.6rem auto 3.5rem;
 }
 .img-collage .collage-main {
-  width: 78%;
+  display: block;
+  width: 62%;
+  margin: 0 auto;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
 .img-collage .collage-over {
   position: absolute;
-  right: 0;
-  bottom: -2.4rem;
-  width: 52%;
+  right: 7%;
+  bottom: -2.2rem;
+  width: 48%;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
