@@ -719,8 +719,8 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   font-style: italic;
 }
 .prose strong { color: var(--violet-deep); font-weight: 500; }
-.prose a { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
-.prose a:hover { color: var(--violet-deep); }
+.prose a:not(.btn) { color: var(--violet); text-decoration: underline; text-underline-offset: 3px; }
+.prose a:not(.btn):hover { color: var(--violet-deep); }
 
 /* Grilles contenu (points de vente, engagements…) */
 .card-grid {
