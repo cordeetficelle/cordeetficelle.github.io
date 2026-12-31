@@ -773,6 +773,12 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   font-size: .95rem;
   color: var(--ink-soft);
 }
+.contact-card a {
+  color: var(--violet);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.contact-card a:hover { color: var(--violet-deep); }
 .contact-steps li::before {
   counter-increment: c;
   content: counter(c);
