@@ -326,7 +326,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 }
 .values-text p { color: rgba(255,255,255,.82); margin-bottom: 1.2rem; }
 .values-text strong { color: var(--lavande); font-weight: 500; }
-.values-text .btn-outline { color: var(--lavande); border-color: var(--lavande); margin-top: .6rem; }
+.values-text .btn-outline { background: var(--white); color: var(--violet-deep); border-color: var(--white); margin-top: .6rem; }
 .values-text .btn-outline:hover { background: var(--lavande); color: var(--violet-deep); }
 .values-list { list-style: none; display: grid; gap: 1.4rem; }
 .values-list li {
